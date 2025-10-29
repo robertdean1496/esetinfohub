@@ -3,7 +3,7 @@ How to Login ESET Account Easily
 
 Managing your cybersecurity tools is easier when you have full access to your ESET account. ESET is one of the most trusted names in antivirus and internet security, protecting millions of users around the world. Logging into your ESET account allows you to manage your licenses, monitor device protection, renew your subscription, and access customer support.  
 
-.. image:: https://mcafee-antivirus.readthedocs.io/en/latest/_images/click-here.gif
+.. image:: start.png
    :alt: My Project Logo
    :width: 400px
    :align: center
